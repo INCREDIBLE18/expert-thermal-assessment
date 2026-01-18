@@ -1,0 +1,13 @@
+# Core dependencies for thermal model
+# No external dependencies required for basic thermal calculations
+
+# Optional dependencies for Excel reading
+openpyxl>=3.1.0
+
+# Optional dependencies for Flask API
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Optional dependencies for data visualization
+matplotlib>=3.8.0
+numpy>=1.26.0
